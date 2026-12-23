@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const current = (location.pathname.split('/').pop() || 'index.html');
   document.querySelectorAll('.nav-links a').forEach(a => {
     const href = a.getAttribute('href');
-    if (href === current){ a.classList.add('active'); }
+    if (href === current || (href === './' && current === 'index.html')){ a.classList.add('active'); }
   });
 
   /* Language pills need no JS - they are plain links */
